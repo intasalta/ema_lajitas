@@ -9,7 +9,7 @@ ELEV:     0 m  LAT:   LONG:
     MEAN                              DEG   DEG         WIND                 DOM
 DAY TEMP  HIGH   TIME   LOW    TIME   DAYS  DAYS  RAIN  SPEED HIGH   TIME    DIR
 ------------------------------------------------------------------------------------
- 1  29.9  37.6   16:00  24.2    6:45   0.0  10.8   6.2   7.6  38.6   18:00    SW
+ 1  29.9  37.6   16:00  24.2    6:45   0.0  10.8   6.8   7.6  38.6   18:00    SW
  2
  3
  4
@@ -41,12 +41,12 @@ DAY TEMP  HIGH   TIME   LOW    TIME   DAYS  DAYS  RAIN  SPEED HIGH   TIME    DIR
 30
 31
 -------------------------------------------------------------------------------------
-    29.9  37.6     1    24.2     1     0.0  10.8   6.2   7.6  38.6     1      SW
+    29.9  37.6     1    24.2     1     0.0  10.8   6.8   7.6  38.6     1      SW
 
 Max >=  32.0:  1
 Max <=   0.0:  0
 Min <=   0.0:  0
 Min <= -18.0:  0
-Max Rain: 6.20 ON 01/12/26
+Max Rain: 6.81 ON 01/12/26
 Days of Rain: 1 (> .2 mm) 1 (> 2 mm) 0 (> 20 mm)
 Heat Base:  18.3  Cool Base:  18.3  Method: Integration
