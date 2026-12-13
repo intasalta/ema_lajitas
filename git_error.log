@@ -1,4 +1,4 @@
-[dom 13/12/2026  2:02:07,61] Inicio de ejecucion 
+[dom 13/12/2026  2:18:15,85] Inicio de ejecucion 
 
 	                   7	C:\WeatherLink\lajitas\Images\Profile1\
 	*Directorio EXTRA      -1	C:\WeatherLink\lajitas\web\.git\
@@ -153,7 +153,7 @@
 	  *Archivo EXTRA		    7254	2026_10.pdf
 	  *Archivo EXTRA		    7102	2026_11.pdf
 	  *Archivo EXTRA		   21566	downld02.csv
-	  *Archivo EXTRA		   24388	downld02.xlsx
+	  *Archivo EXTRA		   24389	downld02.xlsx
 	  *Archivo EXTRA		  103171	downld08.csv
 	  *Archivo EXTRA		   97921	downld08.xlsx
 	  *Archivo EXTRA		   17447	generar_pdf_noaa.py
