@@ -1,6 +1,18 @@
 [
   {
     "anio": 2026,
+    "mes": 12,
+    "mes_nombre": "Diciembre",
+    "archivo": "2026_12.pdf",
+    "temp_media": 26.5,
+    "temp_max": 43.4,
+    "temp_min": 14.9,
+    "lluvia_total": 102.8,
+    "rafaga_max": 75.6,
+    "fecha_generacion": "2027-01-01 18:33:06"
+  },
+  {
+    "anio": 2026,
     "mes": 11,
     "mes_nombre": "Noviembre",
     "archivo": "2026_11.pdf",
