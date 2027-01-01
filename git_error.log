@@ -1,4 +1,4 @@
-[vie 01/01/2027 18:16:59,87] Inicio de ejecucion 
+[vie 01/01/2027 18:31:59,85] Inicio de ejecucion 
 
 	                   7	C:\WeatherLink\lajitas\Images\Profile1\
 	*Directorio EXTRA      -1	C:\WeatherLink\lajitas\web\.git\
@@ -153,11 +153,11 @@
 	  *Archivo EXTRA		    7254	2026_10.pdf
 	  *Archivo EXTRA		    7102	2026_11.pdf
 	  *Archivo EXTRA		    7296	2026_12.pdf
-	  *Archivo EXTRA		   28812	2027-01.wlk
-	  *Archivo EXTRA		   59969	downld02.csv
-	  *Archivo EXTRA		   58884	downld02.xlsx
-	  *Archivo EXTRA		  141436	downld08.csv
-	  *Archivo EXTRA		  132905	downld08.xlsx
+	  *Archivo EXTRA		   34532	2027-01.wlk
+	  *Archivo EXTRA		   24265	downld02.csv
+	  *Archivo EXTRA		   27214	downld02.xlsx
+	  *Archivo EXTRA		  105983	downld08.csv
+	  *Archivo EXTRA		  101350	downld08.xlsx
 	  *Archivo EXTRA		   17447	generar_pdf_noaa.py
 	  *Archivo EXTRA		      51	git_error.log
 	  *Archivo EXTRA		     839	informes.json
@@ -166,8 +166,8 @@
 	  *Archivo EXTRA		    3798	parse_data.py
 	  *Archivo EXTRA		   82812	resumen.html
 	  *Archivo EXTRA		   30152	tiempo_hoy.html
-	  M s reciente		  100811	downld02.txt100%  
-	  M s reciente		  220043	downld08.txt100%  
+	  M s reciente		   35813	downld02.txt100%  
+	  M s reciente		  155045	downld08.txt100%  
 	  M s reciente		   73637	index.html100%  
 	  M s reciente		    1096	NOAAMO.TXT100%  
 	  M s reciente		    3438	NOAAPRMO.TXT100%  
