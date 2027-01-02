@@ -1,4 +1,4 @@
-[s b 02/01/2027  7:31:59,80] Inicio de ejecucion 
+[s b 02/01/2027  7:46:59,84] Inicio de ejecucion 
 
 	                   7	C:\WeatherLink\lajitas\Images\Profile1\
 	*Directorio EXTRA      -1	C:\WeatherLink\lajitas\web\.git\
@@ -154,10 +154,10 @@
 	  *Archivo EXTRA		    7102	2026_11.pdf
 	  *Archivo EXTRA		    7296	2026_12.pdf
 	  *Archivo EXTRA		  148844	2027-01.wlk
-	  *Archivo EXTRA		   17924	downld02.csv
-	  *Archivo EXTRA		   21587	downld02.xlsx
-	  *Archivo EXTRA		  100027	downld08.csv
-	  *Archivo EXTRA		   95211	downld08.xlsx
+	  *Archivo EXTRA		   18066	downld02.csv
+	  *Archivo EXTRA		   21710	downld02.xlsx
+	  *Archivo EXTRA		  100169	downld08.csv
+	  *Archivo EXTRA		   95344	downld08.xlsx
 	  *Archivo EXTRA		   17447	generar_pdf_noaa.py
 	  *Archivo EXTRA		      51	git_error.log
 	  *Archivo EXTRA		     839	informes.json
@@ -166,16 +166,49 @@
 	  *Archivo EXTRA		    3798	parse_data.py
 	  *Archivo EXTRA		   82812	resumen.html
 	  *Archivo EXTRA		   30152	tiempo_hoy.html
-	  M s reciente		   26705	downld02.txt100%  
-	  M s reciente		  145937	downld08.txt100%  
-	  M s reciente		   73635	index.html100%  
-	  M s reciente		    1174	NOAAMO.TXT100%  
-	  M s reciente		    3438	NOAAPRMO.TXT100%  
-	  M s reciente		    3214	NOAAPRYR.TXT100%  
-	  M s reciente		    1685	NOAAYR.TXT100%  
 
 	                 147	C:\WeatherLink\lajitas\
 	  M s reciente		  121388	2013-12.wlk100%  
+	  M s reciente		  136612	2014-01.wlk100%  
+	  M s reciente		  123412	2014-02.wlk100%  
+	  M s reciente		  136612	2014-03.wlk100%  
+	  M s reciente		  132212	2014-04.wlk100%  
+	  M s reciente		  136612	2014-05.wlk100%  
+	  M s reciente		  132212	2014-06.wlk100%  
+	  M s reciente		  136612	2014-07.wlk100%  
+	  M s reciente		   15348	2014-08.wlk100%  
+	  M s reciente		   22212	2014-09.wlk100%  
+	  M s reciente		  136612	2014-10.wlk100%  
+	  M s reciente		  132212	2014-11.wlk100%  
+	  M s reciente		  136612	2014-12.wlk100%  
+	  M s reciente		  136612	2015-01.wlk100%  
+	  M s reciente		  123412	2015-02.wlk100%  
+	  M s reciente		  136612	2015-03.wlk100%  
+	  M s reciente		  132212	2015-04.wlk100%  
+	  M s reciente		  136612	2015-05.wlk100%  
+	  M s reciente		  136612	2015-07.wlk100%  
+	  M s reciente		  136612	2015-08.wlk100%  
+	  M s reciente		  132212	2015-09.wlk100%  
+	  M s reciente		  136612	2015-10.wlk100%  
+	  M s reciente		  132212	2015-11.wlk100%  
+	  M s reciente		  136612	2015-12.wlk100%  
+	  M s reciente		  136612	2016-01.wlk100%  
+	  M s reciente		  127812	2016-02.wlk100%  
+	  M s reciente		  136612	2016-03.wlk100%  
+	  M s reciente		  132212	2016-04.wlk100%  
+	  M s reciente		  136612	2016-05.wlk100%  
+	  M s reciente		  132212	2016-06.wlk100%  
+	  M s reciente		  136612	2016-07.wlk100%  
+	  M s reciente		  141364	2016-08.wlk100%  
+	  M s reciente		  136612	2016-12.wlk100%  
+	  M s reciente		  136612	2017-01.wlk100%  
+	  M s reciente		  123412	2017-02.wlk100%  
+	  M s reciente		  136612	2017-03.wlk100%  
+	  M s reciente		   82316	2017-04.wlk100%  
+	  M s reciente		  166444	2017-10.wlk100%  
+	  M s reciente		  258668	2017-11.wlk100%  
+	  M s reciente		  267556	2017-12.wlk100%  
+	  M s reciente		  267556	2018-01.wlk100%  
 	  M s reciente		  228924	2026-01.wlk100%  
 	  M s reciente		  241684	2026-02.wlk100%  
 	  M s reciente		  267556	2026-03.wlk100%  
